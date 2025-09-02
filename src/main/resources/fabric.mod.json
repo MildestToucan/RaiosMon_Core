@@ -3,15 +3,15 @@
 	"id": "raiosmon_core",
 	"version": "${version}",
 	"name": "Raiosmon_Core",
-	"description": "This is an example description! Tell everyone what your mod is about!",
+	"description": "Core mod for a modded server with a bunch of folks.",
 	"authors": [
-		"Me!"
+		"GauntRecluse"
 	],
 	"contact": {
 		"homepage": "https://fabricmc.net/",
-		"sources": "https://github.com/FabricMC/fabric-example-mod"
+		"sources": "https://github.com/MildestToucan/RaiosMon_Core"
 	},
-	"license": "CC0-1.0",
+	"license": "ARR",
 	"icon": "assets/raiosmon_core/icon.png",
 	"environment": "*",
 	"entrypoints": {

@@ -1,13 +1,14 @@
 {
-	"required": true,
-	"package": "net.gauntrecluse.raiosmon_core.mixin",
-	"compatibilityLevel": "JAVA_21",
-	"mixins": [
-	],
-	"injectors": {
-		"defaultRequire": 1
-	},
-	"overwrites": {
-		"requireAnnotations": true
+  "required": true,
+  "package": "net.gauntrecluse.raiosmon_core.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "mixins": [
+    "WorldMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  },
+  "overwrites": {
+    "requireAnnotations": true
 	}
 }
