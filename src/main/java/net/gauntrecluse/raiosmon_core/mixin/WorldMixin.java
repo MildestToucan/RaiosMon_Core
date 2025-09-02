@@ -25,5 +25,4 @@ public abstract class WorldMixin {
     private boolean changeGamerule(GameRules instance, GameRules.Key<GameRules.BooleanRule> rule, Operation<Boolean> original) {
         return getGameRules().getBoolean(Raiosmon_Core.CAN_MOB_EXPLOSIONS_BREAK_BLOCKS);
     }
-
 }
